@@ -1,0 +1,12 @@
+#include <windows.h>
+201 RCDATA "ui\\assets\\Montserrat-Regular.ttf"
+202 RCDATA "ui\\assets\\Montserrat-Medium.ttf"
+203 RCDATA "ui\\assets\\Montserrat-SemiBold.ttf"
+204 RCDATA "ui\\assets\\weapon_icons.png"
+205 RCDATA "ui\\assets\\RobRun-Icons.ttf"
+206 RCDATA "ui\\assets\\NotoSans-Medium.ttf"
+207 RCDATA "ui\\assets\\cargo_icons.png"
+208 RCDATA "ui\\assets\\item_icons.png"
+209 RCDATA "ui\\assets\\skin_icons.png"
+210 RCDATA "ui\\assets\\Montserrat-Bold.ttf"
+1 24 "app.manifest"
